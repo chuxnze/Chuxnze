@@ -54,7 +54,7 @@ A collection of practical workflow automation projects focused on reducing repet
 
 ## Connect
 
-[LinkedIn](#) · [Portfolio](#)
+[LinkedIn]((https://www.linkedin.com/in/chuksnze/)) · [Portfolio](https://chuksnzeadibe.netlify.app/)
 
 ---
 
